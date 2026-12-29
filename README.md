@@ -19,6 +19,7 @@ I design end-to-end data and AI solutions, from data acquisition and engineering
 | Project | Technologies | Highlights |
 |---|---|---|
 | [PulseSearch AI](https://github.com/dohabelghadi/pulsesearch-ai) | Kafka, Cassandra, FastAPI, React, Docker | 6 Docker services and 500 historically analyzed posts |
+| [GoVentes BI ETL](https://github.com/dohabelghadi/goventes-bi-etl) | SQL Server, SSIS, SCD Type 2, Dimensional Modeling | End-to-end data warehouse and automated ETL across 500,441 source records and 5 relational tables |
 | [Financial Market BI](https://github.com/dohabelghadi/financial-market-bi) | Python, ETL, SQL Server, Power BI | Automated analytics pipeline, transactional loading and 9 offline tests |
 | [Orion Sales Analytics](https://github.com/dohabelghadi/orion-sales-analytics) | Power BI, DAX, Power Query | 951,669 historical order lines and 26 DAX measures |
 | [Wilaya Casablanca BI](https://github.com/dohabelghadi/wilaya-casablanca-powerbi) | Power BI, DAX, Power Query | 24 validated KPIs and 48 documented DAX measures |
