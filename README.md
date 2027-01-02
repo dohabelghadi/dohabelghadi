@@ -33,6 +33,7 @@ I design end-to-end data and AI solutions, from data acquisition and engineering
 | [AirSense MA](https://github.com/dohabelghadi/air-quality-prediction-morocco) | Scikit-learn, Flower, Flask | Same-time air quality estimation using 6,020 observations across 10 Moroccan cities and 10 federated clients |
 | [Computer Vision Benchmark](https://github.com/dohabelghadi/computer-vision-four-task-benchmark) | PyTorch, CNNs, YOLO | 11 model configurations across 4 computer vision tasks |
 | [Atari DQN Benchmark](https://github.com/dohabelghadi/atari-dqn-benchmark) | PyTorch, Gymnasium, Reinforcement Learning | 10 experimental configurations across 3 Atari environments using one training seed |
+| [RouteLab](https://github.com/dohabelghadi/routelab) | JavaScript, Node.js, Online Learning, Multi-Armed Bandits | 54,000 simulated routing decisions and 30.2% lower mean latency than Round Robin |
 
 ## Applied AI & Software Development
 
