@@ -20,8 +20,8 @@ I design end-to-end data and AI solutions, from data acquisition and engineering
 |---|---|---|
 | [PulseSearch AI](https://github.com/dohabelghadi/pulsesearch-ai) | Kafka, Cassandra, FastAPI, React, Docker | 6 Docker services and 500 historically analyzed posts |
 | [GoVentes BI ETL](https://github.com/dohabelghadi/goventes-bi-etl) | SQL Server, SSIS, SCD Type 2, Dimensional Modeling | End-to-end data warehouse and automated ETL across 500,441 source records and 5 relational tables |
-| [Financial Market BI](https://github.com/dohabelghadi/financial-market-bi) | Python, ETL, SQL Server, Power BI | Automated analytics pipeline, transactional loading and 9 offline tests |
-| [Orion Sales Analytics](https://github.com/dohabelghadi/orion-sales-analytics) | Power BI, DAX, Power Query | 951,669 historical order lines and 26 DAX measures |
+| [Financial Market BI](https://github.com/dohabelghadi/financial-market-bi) | Python, ETL, SQL Server, Power BI | History-aware ETL, transactional SQL loading and 19 automated tests |
+| [Orion Sales Analytics](https://github.com/dohabelghadi/orion-sales-analytics) | Power BI, DAX, Power Query | 951,669 historical order lines analyzed, 26 DAX measures and a synthetic public demo |
 | [Wilaya Casablanca BI](https://github.com/dohabelghadi/wilaya-casablanca-powerbi) | Power BI, DAX, Power Query | 24 validated KPIs and 48 documented DAX measures |
 
 ## Machine Learning & Deep Learning
@@ -30,7 +30,7 @@ I design end-to-end data and AI solutions, from data acquisition and engineering
 |---|---|---|
 | [MMCTR — TCCN V4](https://github.com/dohabelghadi/mmctr-tccn-v4) | PyTorch, Transformers, Multimodal Learning | 6.15 million training interactions; local validation ROC-AUC of 0.90356 |
 | [OTTO Recommender](https://github.com/dohabelghadi/otto-purchase-aware-ranking) | XGBoost, Retrieval, Learning to Rank | Local weighted Recall@20 of 0.57403 |
-| [AirSense MA](https://github.com/dohabelghadi/air-quality-prediction-morocco) | Scikit-learn, Flower, Flask | 6,020 observations, 10 Moroccan cities and 10 federated clients |
+| [AirSense MA](https://github.com/dohabelghadi/air-quality-prediction-morocco) | Scikit-learn, Flower, Flask | Same-time air quality estimation using 6,020 observations across 10 Moroccan cities and 10 federated clients |
 | [Computer Vision Benchmark](https://github.com/dohabelghadi/computer-vision-four-task-benchmark) | PyTorch, CNNs, YOLO | 11 model configurations across 4 computer vision tasks |
 | [Atari DQN Benchmark](https://github.com/dohabelghadi/atari-dqn-benchmark) | PyTorch, Gymnasium, Reinforcement Learning | 10 experimental configurations across 3 Atari environments using one training seed |
 
